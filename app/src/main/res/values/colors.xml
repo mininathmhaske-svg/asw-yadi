@@ -1,0 +1,6 @@
+<resources>
+    <color name="colorPrimary">#A80F35</color>
+    <color name="navBar">#FFFFFF</color>
+    <color name="splashBg">#A80F35</color>
+    <color name="ic_launcher_background">#A80F35</color>
+</resources>
